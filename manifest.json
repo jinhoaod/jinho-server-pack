@@ -1,0 +1,119 @@
+{
+ "version": "2026-12-10 19:52",
+ "files": [
+  {
+   "path": "update.ps1",
+   "sha256": "dfcbb9c01cecf364281439d04ef7a97ccf4a737aacb8d74911cac503143e2b12",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/update.ps1"
+  },
+  {
+   "path": "instances/Season1-BattleRoyale/.minecraft/mods/fabric-api-0.169.0+26.3.jar",
+   "sha256": "d8d7182b2228979ba75efcbcb5610112d95a2035d0f682394b2d5ac0cfccee0b",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar"
+  },
+  {
+   "path": "instances/Season1-BattleRoyale/.minecraft/mods/replaymod-26.3-2.6.28.jar",
+   "sha256": "13af4ea72fb63c07859f00b716307dc74328e884fe95220580451dad4c52d9c6",
+   "url": "https://cdn.modrinth.com/data/Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar"
+  },
+  {
+   "path": "instances/Season1-BattleRoyale/.minecraft/mods/sodium-fabric-0.9.4+mc26.3.jar",
+   "sha256": "eaabe835d00c45d27fecdaeb41f4a1d8b2152882619f8732b0f4a8c79667462f",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar"
+  },
+  {
+   "path": "instances/Season1-BattleRoyale/.minecraft/mods/voicechat-fabric-2.6.27+26.3.jar",
+   "sha256": "9e1c93144a3f7498e546102f6786aea6e4992866c4c5d21bd2e0edb702399153",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar"
+  },
+  {
+   "path": "instances/Season1-BattleRoyale/.minecraft/mods/xaeroworldmap-fabric-26.3-1.47.3.jar",
+   "sha256": "e38c243c589061288ce5be94b6deb5dc17db1daea8c1a4ff5f1ffbf633841580",
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/WcnIWnOg/xaeroworldmap-fabric-26.3-1.47.3.jar"
+  },
+  {
+   "path": "instances/Season1-BattleRoyale/.minecraft/servers.dat",
+   "sha256": "2514d231625df1f9e09e0e1707e8e27d9e61f29892a882b183f561610a618785",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season1-BattleRoyale/.minecraft/servers.dat"
+  },
+  {
+   "path": "instances/Season1-BattleRoyale/instance.cfg",
+   "sha256": "8d0ccdca21bc5ff89b3b56ad330184bc9f75ae44803161c71925e8c92699ef46",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season1-BattleRoyale/instance.cfg"
+  },
+  {
+   "path": "instances/Season1-BattleRoyale/mmc-pack.json",
+   "sha256": "b8c941a5d3b8d9fbc313d0a7b48125d040ee96657c3d874aae2314bfdd4a7ed5",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season1-BattleRoyale/mmc-pack.json"
+  },
+  {
+   "path": "instances/Season2-ModServer/.minecraft/mods/automodpack-5.0.0-rc.7.jar",
+   "sha256": "96e46ea968e5b24084aff6077bfed9ebffb23c2e8760dde57cc2729b5a3a3717",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season2-ModServer/.minecraft/mods/automodpack-5.0.0-rc.7.jar"
+  },
+  {
+   "path": "instances/Season2-ModServer/.minecraft/servers.dat",
+   "sha256": "666c41fb0a44a40696f0bfd5305f33ad4cdd49b35a09483418dd42db155b6133",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season2-ModServer/.minecraft/servers.dat"
+  },
+  {
+   "path": "instances/Season2-ModServer/instance.cfg",
+   "sha256": "643a6c6ad2e8ee4a9118ca64df7fddd3f728a4f41cd57e36b7dadcdfd1dfc209",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season2-ModServer/instance.cfg"
+  },
+  {
+   "path": "instances/Season2-ModServer/mmc-pack.json",
+   "sha256": "b8c941a5d3b8d9fbc313d0a7b48125d040ee96657c3d874aae2314bfdd4a7ed5",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season2-ModServer/mmc-pack.json"
+  },
+  {
+   "path": "instances/Season3-GunsMagic/.minecraft/mods/automodpack-5.0.0-rc.7.jar",
+   "sha256": "96e46ea968e5b24084aff6077bfed9ebffb23c2e8760dde57cc2729b5a3a3717",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season3-GunsMagic/.minecraft/mods/automodpack-5.0.0-rc.7.jar"
+  },
+  {
+   "path": "instances/Season3-GunsMagic/instance.cfg",
+   "sha256": "b9f69cb949961572ff9ac241a16eea287ba98112bd167f7226af196d1336e59d",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season3-GunsMagic/instance.cfg"
+  },
+  {
+   "path": "instances/Season3-GunsMagic/mmc-pack.json",
+   "sha256": "719f20fcdb5bb70a73a29f56f5dc61d15b250d5cc9525801b2b0a6c7333208a3",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season3-GunsMagic/mmc-pack.json"
+  },
+  {
+   "path": "instances/Season4-AlexsMobs/.minecraft/mods/automodpack-5.0.0-rc.7.jar",
+   "sha256": "96e46ea968e5b24084aff6077bfed9ebffb23c2e8760dde57cc2729b5a3a3717",
+   "url": "https://cdn.modrinth.com/data/k68glP2e/versions/s49Ma0rZ/automodpack-5.0.0-rc.7.jar"
+  },
+  {
+   "path": "instances/Season4-AlexsMobs/instance.cfg",
+   "sha256": "97cffddcc4e26ba7486cbd352cab5950f118df7437ce7ccb9737832889da66e5",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season4-AlexsMobs/instance.cfg"
+  },
+  {
+   "path": "instances/Season4-AlexsMobs/mmc-pack.json",
+   "sha256": "1704f472c4d40da9217fbfc412eb844dc996fa1b07f165bdef3e38025314c8df",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season4-AlexsMobs/mmc-pack.json"
+  }
+ ],
+ "cleanDirs": [
+  "instances/Season1-BattleRoyale/.minecraft/mods"
+ ],
+ "shortcuts": [
+  {
+   "name": "Jinho S1 Battle Royale",
+   "instance": "Season1-BattleRoyale",
+   "server": "jinho612.duckdns.org:25567"
+  },
+  {
+   "name": "Jinho S2 Mod Server",
+   "instance": "Season2-ModServer",
+   "server": "jinho612.duckdns.org:25566"
+  }
+ ],
+ "removeShortcuts": [
+  "Jinho Mod Server",
+  "Jinho Battle Royale"
+ ]
+}

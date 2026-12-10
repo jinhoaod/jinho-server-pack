@@ -1,0 +1,27 @@
+{
+    "components": [
+        {
+            "cachedName": "Minecraft",
+            "cachedVersion": "26.3",
+            "important": true,
+            "uid": "net.minecraft",
+            "version": "26.3"
+        },
+        {
+            "cachedName": "Intermediary Mappings",
+            "cachedVersion": "26.3",
+            "cachedVolatile": true,
+            "dependencyOnly": true,
+            "uid": "net.fabricmc.intermediary",
+            "version": "26.3"
+        },
+        {
+            "cachedName": "Fabric Loader",
+            "cachedVersion": "0.20.1",
+            "important": true,
+            "uid": "net.fabricmc.fabric-loader",
+            "version": "0.20.1"
+        }
+    ],
+    "formatVersion": 1
+}
