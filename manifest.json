@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10 21:52",
+ "version": "2026-12-10 22:07",
  "files": [
   {
    "path": "update.ps1",
@@ -72,6 +72,11 @@
    "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season3-GunsMagic/.minecraft/mods/automodpack-5.0.0-rc.7.jar"
   },
   {
+   "path": "instances/Season3-GunsMagic/.minecraft/servers.dat",
+   "sha256": "666c41fb0a44a40696f0bfd5305f33ad4cdd49b35a09483418dd42db155b6133",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season3-GunsMagic/.minecraft/servers.dat"
+  },
+  {
    "path": "instances/Season3-GunsMagic/instance.cfg",
    "sha256": "b9f69cb949961572ff9ac241a16eea287ba98112bd167f7226af196d1336e59d",
    "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season3-GunsMagic/instance.cfg"
@@ -85,6 +90,11 @@
    "path": "instances/Season4-AlexsMobs/.minecraft/mods/automodpack-5.0.0-rc.7.jar",
    "sha256": "96e46ea968e5b24084aff6077bfed9ebffb23c2e8760dde57cc2729b5a3a3717",
    "url": "https://cdn.modrinth.com/data/k68glP2e/versions/s49Ma0rZ/automodpack-5.0.0-rc.7.jar"
+  },
+  {
+   "path": "instances/Season4-AlexsMobs/.minecraft/servers.dat",
+   "sha256": "666c41fb0a44a40696f0bfd5305f33ad4cdd49b35a09483418dd42db155b6133",
+   "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/instances/Season4-AlexsMobs/.minecraft/servers.dat"
   },
   {
    "path": "instances/Season4-AlexsMobs/instance.cfg",
