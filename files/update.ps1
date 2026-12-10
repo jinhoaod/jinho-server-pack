@@ -1,13 +1,15 @@
-﻿param([string]$Instance = "Season1-BattleRoyale", [string]$Server = "")
+﻿param([string]$Instance = "launcher", [string]$Server = "none")
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $base = "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main"
 $statePath = Join-Path $root "update-state.json"
 
 function Start-Game {
+    $exe = Join-Path $root "prismlauncher.exe"
+    if ($Instance -eq "launcher") { Start-Process -FilePath $exe -WorkingDirectory $root; return }
     $a = @('-l', $Instance)
-    if ($Server) { $a += @('-s', $Server) }
+    if ($Server -and $Server -ne "none") { $a += @('-s', $Server) }
     $a += '--show-window'
-    Start-Process -FilePath (Join-Path $root "prismlauncher.exe") -ArgumentList $a -WorkingDirectory $root
+    Start-Process -FilePath $exe -ArgumentList $a -WorkingDirectory $root
 }
 
 function Get-LocalPath([string]$rel) {

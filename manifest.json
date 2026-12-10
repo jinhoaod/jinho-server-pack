@@ -1,9 +1,9 @@
 {
- "version": "2026-12-10 22:07",
+ "version": "2026-12-10 22:09",
  "files": [
   {
    "path": "update.ps1",
-   "sha256": "610a4e5ff7be36355d4e33754352baff47f7d55a08a98796757c26eba2febe16",
+   "sha256": "88e0a30d9cca619e9c423e5590b1aeb05b375009c4a9c4088d9e5d90355ee8b4",
    "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/update.ps1"
   },
   {
@@ -112,19 +112,16 @@
  ],
  "shortcuts": [
   {
-   "name": "Jinho S1 Battle Royale",
-   "instance": "Season1-BattleRoyale",
-   "server": "jinho612.duckdns.org:25567"
-  },
-  {
-   "name": "Jinho S2 Mod Server",
-   "instance": "Season2-ModServer",
-   "server": "jinho612.duckdns.org:25566"
+   "name": "Jinho Server",
+   "instance": "launcher",
+   "server": "none"
   }
  ],
  "removeShortcuts": [
   "Jinho Mod Server",
-  "Jinho Battle Royale"
+  "Jinho Battle Royale",
+  "Jinho S1 Battle Royale",
+  "Jinho S2 Mod Server"
  ],
  "knownHosts": {
   "jinho612.duckdns.org:25566": "a157bedd148b766b028a8e7f2af76b58c9be67c78a30ae89f04fcbc070665ec2"
