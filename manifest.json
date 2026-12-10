@@ -1,9 +1,9 @@
 {
- "version": "2026-12-10 19:57",
+ "version": "2026-12-10 21:52",
  "files": [
   {
    "path": "update.ps1",
-   "sha256": "dfcbb9c01cecf364281439d04ef7a97ccf4a737aacb8d74911cac503143e2b12",
+   "sha256": "610a4e5ff7be36355d4e33754352baff47f7d55a08a98796757c26eba2febe16",
    "url": "https://raw.githubusercontent.com/jinhoaod/jinho-server-pack/main/files/update.ps1"
   },
   {
@@ -115,5 +115,8 @@
  "removeShortcuts": [
   "Jinho Mod Server",
   "Jinho Battle Royale"
- ]
+ ],
+ "knownHosts": {
+  "jinho612.duckdns.org:25566": "a157bedd148b766b028a8e7f2af76b58c9be67c78a30ae89f04fcbc070665ec2"
+ }
 }

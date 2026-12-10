@@ -79,6 +79,26 @@ try {
         if (Test-Path $p) { Remove-Item $p -Force }
     }
 
+    if ($manifest.knownHosts) {
+        $khPath = Join-Path $env:LOCALAPPDATA "automodpack\data\known-hosts.json"
+        $hosts = @{}
+        if (Test-Path $khPath) {
+            $kh = Get-Content $khPath -Raw -Encoding UTF8 | ConvertFrom-Json
+            if ($kh.hosts) { $kh.hosts.PSObject.Properties | ForEach-Object { $hosts[$_.Name] = $_.Value } }
+        }
+        $changed = $false
+        $manifest.knownHosts.PSObject.Properties | ForEach-Object {
+            if (-not $hosts[$_.Name] -or $hosts[$_.Name].fingerprint -ne $_.Value) {
+                $hosts[$_.Name] = @{ fingerprint = $_.Value; reason = "TOFU" }
+                $changed = $true
+            }
+        }
+        if ($changed) {
+            New-Item -ItemType Directory -Path (Split-Path -Parent $khPath) -Force | Out-Null
+            [IO.File]::WriteAllText($khPath, (@{ hosts = $hosts } | ConvertTo-Json -Depth 5), (New-Object Text.UTF8Encoding $false))
+        }
+    }
+
     @{ version = $manifest.version; files = $files; shortcuts = $shortcuts } | ConvertTo-Json -Depth 5 | Set-Content $statePath -Encoding UTF8
     Write-Host "완료 (버전 $($manifest.version))"
 } catch {
